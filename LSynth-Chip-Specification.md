@@ -1,5 +1,3 @@
-# LSynth Chip specifications
-
 ## Behavior:
 The LSynth chip will have four channels. Each channel has a floating point number that loops from 0 to 1, representing the period of the sound playing. This number advances by frequency/timestep allowing generated waves to be contiguous over different pitches and waveforms.
 
